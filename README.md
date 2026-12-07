@@ -1,6 +1,6 @@
 # Customer Health Intelligence
 
-### Customer Intelligence, Revenue Protection & Growth Automation
+### Customer Success health scoring · Revenue protection · Explainable action
 
 <p align="center">
   <a href="https://gracianb.github.io/customer-health-intelligence/"><img src="./docs/assets/hero-command-center.jpg" alt="Command Center — executive overview, healthcare marketplace profile (fictitious demo data)" width="100%"></a>
@@ -20,6 +20,8 @@
 </p>
 
 Configurable Customer Success / RevOps health scoring that turns product and support signals into **Health Score · Risk Level · Reason · Recommended Action**, a prioritised queue, a revenue lens, and a static **Command Center**.
+
+**What this demonstrates:** how a CS leader can move from scattered adoption, support and renewal signals to an inspectable prioritisation system—without presenting a rules-based demo as a calibrated churn model.
 
 Sector profiles are **generic, conceptual archetypes** — a healthcare marketplace, a real-estate brokerage and a dynamic pricing SaaS — populated with **fictitious** accounts. They do not represent any real company.
 
