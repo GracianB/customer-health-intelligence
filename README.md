@@ -19,6 +19,8 @@
   <a href="https://gracianb.github.io/customer-health-intelligence/"><img alt="Live demo" src="https://img.shields.io/badge/demo-GitHub%20Pages-2563eb?style=flat-square"></a>
 </p>
 
+<p align="center"><a href="https://gracianb.github.io/GracianB/"><img src="https://img.shields.io/badge/HUB-GracianB-C4A574?style=for-the-badge&labelColor=06070a" alt="Volver al hub GracianB" /></a></p>
+
 Configurable Customer Success / RevOps health scoring that turns product and support signals into **Health Score · Risk Level · Reason · Recommended Action**, a prioritised queue, a revenue lens, and a static **Command Center**.
 
 **What this demonstrates:** how a CS leader can move from scattered adoption, support and renewal signals to an inspectable prioritisation system—without presenting a rules-based demo as a calibrated churn model.
