@@ -42,6 +42,8 @@ const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
+<meta name="robots" content="noindex"/>
+<meta name="description" content="Sample Customer Health report generated from fictitious demo data."/>
 <title>${esc(cfg.profile_name)} — Customer Health Report (DEMO)</title>
 <style>
 body{font-family:system-ui,sans-serif;margin:24px;color:#122;background:#f7f8fa}
